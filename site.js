@@ -3,25 +3,18 @@
  *
  * checkoutUrl: the payment page from your gateway (Paddle checkout link, Safepay/PayFast hosted page…).
  *              Leave empty until it's ready: the buy buttons then say "Coming soon" and link to supportEmail.
+ *              After payment, the gateway (or you) emails the buyer the download links. They are never on this site.
  */
-window.VOICEFLOW_SITE = {
+window.DICTAVUE_SITE = {
   price: '$29',
-  priceNote: 'one-time · use on up to 3 computers',
-  trialDays: 14,
+  priceNote: 'one-time payment · yours forever',
   checkoutUrl: '',
   supportEmail: 'support@example.com',
   version: '0.1.0',
-  downloads: {
-    mac: 'https://github.com/SalmanArshad146/voiceflow/releases/latest/download/VoiceFlow-0.1.0-mac-arm64.zip',
-    macIntel: 'https://github.com/SalmanArshad146/voiceflow/releases/latest/download/VoiceFlow-0.1.0-mac-x64.zip',
-    windows: 'https://github.com/SalmanArshad146/voiceflow/releases/latest/download/VoiceFlow-Portable-0.1.0-x64.exe',
-    linux: 'https://github.com/SalmanArshad146/voiceflow/releases/latest/download/VoiceFlow-0.1.0-x86_64.AppImage',
-    linuxDeb: 'https://github.com/SalmanArshad146/voiceflow/releases/latest/download/voiceflow_0.1.0_amd64.deb',
-  },
 };
 
 (function () {
-  const cfg = window.VOICEFLOW_SITE;
+  const cfg = window.DICTAVUE_SITE;
   const $$ = (sel) => document.querySelectorAll(sel);
 
   // Text placeholders: <span data-site="price"></span>
@@ -39,30 +32,11 @@ window.VOICEFLOW_SITE = {
     if (cfg.checkoutUrl) {
       el.href = cfg.checkoutUrl;
     } else {
-      el.href = `mailto:${cfg.supportEmail}?subject=${encodeURIComponent('Buying VoiceFlow')}`;
+      el.href = `mailto:${cfg.supportEmail}?subject=${encodeURIComponent('Buying Dictavue')}`;
       el.textContent = 'Coming soon: email us';
     }
   });
 
-  // Download links
-  $$('[data-download]').forEach((el) => {
-    const url = cfg.downloads[el.dataset.download];
-    if (url) el.href = url;
-  });
-
-  // Main download button: best guess for the visitor's computer
-  const ua = navigator.userAgent;
-  const os = /Windows/i.test(ua) ? 'windows' : /Mac OS X|Macintosh/i.test(ua) ? 'mac' : /Linux|X11/i.test(ua) && !/Android/i.test(ua) ? 'linux' : null;
-  const labels = { windows: 'Download for Windows', mac: 'Download for Mac', linux: 'Download for Linux' };
-  $$('[data-download-auto]').forEach((el) => {
-    if (os) {
-      el.href = cfg.downloads[os];
-      el.textContent = labels[os];
-    } else {
-      el.href = '#download';
-    }
-  });
-  document.documentElement.dataset.os = os || 'other';
 
   $$('[data-year]').forEach((el) => (el.textContent = String(new Date().getFullYear())));
 })();

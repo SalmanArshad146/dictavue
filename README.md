@@ -1,10 +1,10 @@
-# VoiceFlow website
+# Dictavue website
 
-The public sales site: features, pricing, downloads, FAQ, a thank-you page, privacy and terms. It's
+The public sales site: features, pricing, FAQ, a thank-you page, privacy and terms. It's
 plain HTML, CSS and a little JavaScript, with no build step.
 
 ## Edit
-- **Price, checkout link, support email, download links:** `site.js` (the `VOICEFLOW_SITE` object at the top).
+- **Price, checkout link, support email:** `site.js` (the `DICTAVUE_SITE` object at the top).
   - `checkoutUrl` is the payment page from your gateway. While it's empty, the buy buttons read
     "Coming soon: email us".
   - Set the gateway's "after payment" redirect to `https://yourdomain.com/thanks.html`.
@@ -23,9 +23,6 @@ Upload the folder to any static host:
 - **GitHub Pages:** publish the `website` folder.
 
 ## Downloads
-The links point at GitHub Releases (`…/releases/latest/download/<file>`). Each new version:
-1. Create a release.
-2. Attach the files from `dist/`.
-3. Update the file names in `site.js` if the version changed.
-
-The repository (or at least its releases) must be public for those links to work.
+The site never links to the installers, so only buyers get them. Deliver them after payment:
+- set up your payment gateway to email download links after each sale, or
+- send the links yourself, for example from a private Google Drive or Dropbox folder.
