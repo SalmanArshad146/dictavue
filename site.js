@@ -6,7 +6,7 @@
  * downloads:   installers attached to the GitHub release (github.com/SalmanArshad146/dictavue/releases).
  */
 window.DICTAVUE_SITE = {
-  price: '$29',
+  price: '$5',
   priceNote: 'one-time payment · yours forever',
   checkoutUrl: '',
   supportEmail: 'support@example.com',
