@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy · VoiceFlow</title>
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap top-row">
+        <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28" />VoiceFlow</a>
+        <span class="spacer"></span>
+        <a class="btn small" href="index.html#download">Download</a>
+      </div>
+    </header>
+    <main class="wrap page">
+      <h1>Privacy</h1>
+      <p class="muted">Last updated: December 2026</p>
+      <p>VoiceFlow is a desktop app. It's built so that your words stay on your computer except where they have to go somewhere to work.</p>
+
+      <h2>What stays on your computer</h2>
+      <ul>
+        <li>Your dictation history, meeting transcripts, screenshots, dictionary, snippets and settings.</li>
+        <li>Voice profiles used to recognise people in meetings.</li>
+        <li>Your API keys, encrypted with your system's keychain.</li>
+        <li>Audio recordings are <b>not</b> saved unless you switch that on in Settings.</li>
+      </ul>
+
+      <h2>What leaves your computer</h2>
+      <ul>
+        <li><b>Speech recognition:</b> your audio (and the text for clean-up and name detection) is sent to Google Gemini using <em>your</em> API key, or to OpenAI/Anthropic if you choose those. Their privacy terms apply to that data. We never see it.</li>
+        <li><b>Licence checks:</b> when you activate, and about once a week after that, the app sends your licence key, a random ID for this installation and your computer's name to our licence server so we can count activations. Nothing about what you dictate is ever sent.</li>
+        <li><b>Payment:</b> when you buy, your card details go directly to our payment provider. We receive your email address and order details, which we use to send your licence key and help you with support.</li>
+      </ul>
+
+      <h2>What we don't do</h2>
+      <ul>
+        <li>No analytics or tracking inside the app.</li>
+        <li>No selling or sharing of your information.</li>
+        <li>No access to your transcripts, recordings or history.</li>
+      </ul>
+
+      <h2>Your choices</h2>
+      <p>You can delete history and meetings from inside the app at any time, turn history off, or remove VoiceFlow and its data folder. To have your licence record deleted, email <a data-site-mail href="#"></a>.</p>
+    </main>
+    <footer class="foot">
+      <div class="wrap foot-row">
+        <span>© <span data-year>2026</span> VoiceFlow</span>
+        <span class="spacer"></span>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a data-site-mail href="#">Contact</a>
+      </div>
+    </footer>
+    <script src="site.js"></script>
+  </body>
+</html>

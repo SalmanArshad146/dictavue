@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VoiceFlow · Speak anywhere, text appears at your cursor</title>
+    <meta name="description" content="VoiceFlow is desktop dictation for Mac, Windows and Linux. Hold a shortcut, speak, and clean, punctuated text lands in any app. Plus meeting transcripts with speaker names." />
+    <meta property="og:title" content="VoiceFlow: speak anywhere, text appears at your cursor" />
+    <meta property="og:description" content="Desktop dictation and meeting transcripts for Mac, Windows and Linux." />
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap top-row">
+        <a class="brand" href="#top" aria-label="VoiceFlow home"><img src="assets/logo.svg" alt="" width="28" height="28" />VoiceFlow</a>
+        <nav class="links" aria-label="Main">
+          <a href="#features">Features</a>
+          <a href="#meetings">Meetings</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a class="btn small" href="#download">Download</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">Dictation for your desktop</p>
+          <h1>Speak anywhere.<br />Text appears at your cursor.</h1>
+          <p class="lead">
+            Hold a shortcut, talk naturally, let go. VoiceFlow turns your voice into clean, punctuated text in whatever app you're using:
+            email, chat, docs, code editors. Up to four times faster than typing.
+          </p>
+          <div class="cta">
+            <a class="btn" href="#download" data-download-auto>Download free trial</a>
+            <a class="btn ghost" href="#pricing">See pricing</a>
+          </div>
+          <p class="fine"><span data-site="trialDays">14</span>-day free trial · no account needed · Mac, Windows &amp; Linux</p>
+        </div>
+
+        <div class="demo" aria-hidden="true">
+          <div class="window">
+            <div class="window-bar"><i></i><i></i><i></i><span>New message</span></div>
+            <div class="window-body">
+              <p class="mail-to">To: <b>Hasnat</b></p>
+              <p class="typed">
+                Hi Hasnat, thanks for the quick call today. I'll send the updated proposal by Friday, and let's catch up again next week<span class="caret"></span>
+              </p>
+            </div>
+          </div>
+          <div class="pill"><span class="dot"></span>Listening<span class="bars"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <p class="said">You said: <em>"hi hasnat thanks for the uh quick call today i'll send the updated proposal by friday and let's catch up again next week"</em></p>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section id="features" class="wrap section">
+        <h2>Typing, without the typing</h2>
+        <p class="section-lead">Everything happens where your cursor already is. No new window to copy from.</p>
+        <div class="grid">
+          <article class="feature">
+            <div class="icon">⌨︎</div>
+            <h3>Works in every app</h3>
+            <p>Gmail, Slack, WhatsApp, Word, VS Code, your browser. If it has a text box, VoiceFlow can type into it.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">✦</div>
+            <h3>Cleaned up for you</h3>
+            <p>Filler words, false starts and "uhm"s are removed. You get punctuation, capitals and paragraphs, not a raw transcript.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">⌥</div>
+            <h3>Hold to talk or hands-free</h3>
+            <p>Hold the shortcut while you speak, or tap once and keep talking. A floating control does the same with one click.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">Aa</div>
+            <h3>Your words, your spelling</h3>
+            <p>Teach it names, product terms and replacements. Snippets expand a short phrase into a full paragraph.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">文</div>
+            <h3>Many languages</h3>
+            <p>English, Urdu, Hindi, Arabic, Spanish, French, German and more, including speech that mixes languages.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">⟲</div>
+            <h3>History you control</h3>
+            <p>Find and copy anything you dictated. Choose how long it's kept, or turn history off entirely.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Meetings -->
+      <section id="meetings" class="wrap section split">
+        <div>
+          <p class="eyebrow">Meeting transcripts</p>
+          <h2>Know who said what</h2>
+          <p class="section-lead">
+            Click <b>Meeting</b> on the floating control before a call. VoiceFlow records your microphone and the call's audio, then writes the
+            transcript with real names.
+          </p>
+          <ul class="ticks">
+            <li>Speaker names picked up from the conversation ("Thanks, Ali…") and remembered by voice next time</li>
+            <li>Screenshots saved automatically when the shared screen changes</li>
+            <li>Import a recorded meeting video and get the same transcript and screenshots</li>
+            <li>Copy or export as text, with or without timestamps</li>
+          </ul>
+        </div>
+        <div class="transcript" aria-label="Example transcript">
+          <p><b>Ali:</b> Can everyone see the dashboard now?</p>
+          <p><b>Hasnat:</b> Yes. The sign-ups chart looks much better than last month.</p>
+          <p><b>You:</b> Great. I'll send the numbers to the team after this call.</p>
+          <p><b>Ali:</b> Perfect, thanks. Let's meet again on Thursday.</p>
+          <div class="shot-chip">📷 Screenshot · 00:42 · Dashboard</div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section class="wrap section">
+        <h2>Set up in two minutes</h2>
+        <ol class="steps">
+          <li><span>1</span><div><h3>Download &amp; install</h3><p>For Mac (Apple silicon or Intel), Windows or Linux.</p></div></li>
+          <li><span>2</span><div><h3>Add your Gemini key</h3><p>VoiceFlow uses Google Gemini for speech recognition. A free key from Google AI Studio is enough for most people.</p></div></li>
+          <li><span>3</span><div><h3>Hold the shortcut and talk</h3><p>Ctrl + Win (Windows/Linux) or Ctrl + Cmd (Mac). Let go and your text appears.</p></div></li>
+        </ol>
+      </section>
+
+      <!-- Pricing -->
+      <section id="pricing" class="wrap section">
+        <h2>Simple pricing</h2>
+        <p class="section-lead">Try everything free for <span data-site="trialDays">14</span> days. Buy once if it's for you.</p>
+        <div class="price-card">
+          <div>
+            <h3>VoiceFlow</h3>
+            <p class="price"><span data-site="price">$29</span></p>
+            <p class="muted" data-site="priceNote">one-time · use on up to 3 computers</p>
+            <a class="btn wide" href="#" data-buy>Buy VoiceFlow</a>
+            <p class="fine">Pay securely by card (Visa, Mastercard). Your licence key arrives by email straight away.</p>
+          </div>
+          <ul class="ticks">
+            <li>Unlimited dictation in every app</li>
+            <li>Meeting transcripts with speaker names</li>
+            <li>Screenshots and recording import</li>
+            <li>Dictionary, snippets and history</li>
+            <li>Mac, Windows and Linux</li>
+            <li>All 0.x updates included</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Download -->
+      <section id="download" class="wrap section">
+        <h2>Download</h2>
+        <p class="section-lead">The download is the free trial. Enter your licence key in Settings → Licence any time to unlock it permanently.</p>
+        <div class="downloads">
+          <a class="dl" href="#" data-download="mac"><b>Mac</b><span>Apple silicon (M1–M4)</span></a>
+          <a class="dl" href="#" data-download="macIntel"><b>Mac</b><span>Intel</span></a>
+          <a class="dl" href="#" data-download="windows"><b>Windows</b><span>Windows 10 / 11 (64-bit)</span></a>
+          <a class="dl" href="#" data-download="linux"><b>Linux</b><span>AppImage (any distro)</span></a>
+          <a class="dl" href="#" data-download="linuxDeb"><b>Linux</b><span>.deb (Ubuntu, Debian)</span></a>
+        </div>
+        <details class="note">
+          <summary>Mac says "VoiceFlow is damaged and can't be opened"?</summary>
+          <p>Move VoiceFlow to Applications, then run this once in Terminal:</p>
+          <pre><code>xattr -cr /Applications/VoiceFlow.app &amp;&amp; codesign --force --deep --sign - /Applications/VoiceFlow.app</code></pre>
+          <p>Then open it and allow Microphone and Accessibility when asked.</p>
+        </details>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="wrap section">
+        <h2>Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Do I need to pay for Google Gemini as well?</summary>
+            <p>
+              VoiceFlow sends your audio to Google Gemini using your own API key. Google's free tier covers typical personal use; heavy use is
+              billed by Google directly, usually a few cents per hour of audio. VoiceFlow never adds a markup.
+            </p>
+          </details>
+          <details>
+            <summary>Where do my recordings and transcripts go?</summary>
+            <p>
+              Audio goes to Google Gemini to be turned into text, and nowhere else. Your history, meetings, screenshots and dictionary are stored
+              only on your computer. Audio files are not saved unless you switch that on. See the <a href="privacy.html">privacy page</a>.
+            </p>
+          </details>
+          <details>
+            <summary>What happens when the trial ends?</summary>
+            <p>Dictation and meeting recording pause until you enter a licence key. Everything you've already saved stays readable and exportable.</p>
+          </details>
+          <details>
+            <summary>Can I use one licence on several computers?</summary>
+            <p>Yes, up to 3. To move it to a new computer, open Settings → Licence on the old one and click Deactivate.</p>
+          </details>
+          <details>
+            <summary>Does it work offline?</summary>
+            <p>Speech recognition needs the internet. Your licence keeps working offline for 30 days at a time.</p>
+          </details>
+          <details>
+            <summary>I lost my licence key</summary>
+            <p>Email <a data-site-mail href="#"></a> from the address you bought with and we'll send a new one.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot-row">
+        <span>© <span data-year>2026</span> VoiceFlow</span>
+        <span class="spacer"></span>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a data-site-mail href="#">Contact</a>
+      </div>
+    </footer>
+    <script src="site.js"></script>
+  </body>
+</html>
