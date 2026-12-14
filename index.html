@@ -20,7 +20,7 @@
           <a href="#pricing">Pricing</a>
           <a href="#faq">FAQ</a>
         </nav>
-        <a class="btn small" href="#pricing">Buy</a>
+        <a class="btn small" href="#download">Download</a>
       </div>
     </header>
 
@@ -35,7 +35,7 @@
             email, chat, docs, code editors. Up to four times faster than typing.
           </p>
           <div class="cta">
-            <a class="btn" href="#pricing">Get Dictavue</a>
+            <a class="btn" href="#download" data-download-auto>Download</a>
             <a class="btn ghost" href="#features">See features</a>
           </div>
           <p class="fine">Pay once, use it forever · no subscription · Mac, Windows &amp; Linux</p>
@@ -123,7 +123,7 @@
       <section class="wrap section">
         <h2>Set up in two minutes</h2>
         <ol class="steps">
-          <li><span>1</span><div><h3>Buy &amp; install</h3><p>Download links for Mac (Apple silicon or Intel), Windows and Linux arrive right after you pay.</p></div></li>
+          <li><span>1</span><div><h3>Download &amp; install</h3><p>For Mac (Apple silicon or Intel), Windows or Linux.</p></div></li>
           <li><span>2</span><div><h3>Add your Gemini key</h3><p>Dictavue uses Google Gemini for speech recognition. A free key from Google AI Studio is enough for most people.</p></div></li>
           <li><span>3</span><div><h3>Hold the shortcut and talk</h3><p>Ctrl + Win (Windows/Linux) or Ctrl + Cmd (Mac). Let go and your text appears.</p></div></li>
         </ol>
@@ -139,7 +139,7 @@
             <p class="price"><span data-site="price">$29</span></p>
             <p class="muted" data-site="priceNote">one-time payment · yours forever</p>
             <a class="btn wide" href="#" data-buy>Buy Dictavue</a>
-            <p class="fine">Pay securely by card (Visa, Mastercard). Your download links arrive by email straight away.</p>
+            <p class="fine">Pay securely by card (Visa, Mastercard).</p>
           </div>
           <ul class="ticks">
             <li>Unlimited dictation in every app</li>
@@ -152,17 +152,18 @@
         </div>
       </section>
 
-      <!-- Platforms -->
-      <section id="platforms" class="wrap section">
-        <h2>Runs on your computer</h2>
-        <p class="section-lead">One purchase covers every platform. Right after you pay, you get download links for all of them.</p>
+      <!-- Download -->
+      <section id="download" class="wrap section">
+        <h2>Download</h2>
+        <p class="section-lead">Version <span data-site="version">0.1.0</span> for Mac, Windows and Linux.</p>
         <div class="downloads">
-          <div class="dl"><b>Mac</b><span>Apple silicon (M1–M4)</span></div>
-          <div class="dl"><b>Mac</b><span>Intel</span></div>
-          <div class="dl"><b>Windows</b><span>Windows 10 / 11 (64-bit)</span></div>
-          <div class="dl"><b>Linux</b><span>AppImage (any distro)</span></div>
-          <div class="dl"><b>Linux</b><span>.deb (Ubuntu, Debian)</span></div>
+          <a class="dl" href="#" data-download="mac"><b>Mac</b><span>Apple silicon (M1–M4) · .zip</span></a>
+          <a class="dl" href="#" data-download="macIntel"><b>Mac</b><span>Intel · .zip</span></a>
+          <a class="dl" href="#" data-download="windows"><b>Windows</b><span>10 / 11 · portable .exe</span></a>
+          <a class="dl" href="#" data-download="linux"><b>Linux</b><span>AppImage (any distro)</span></a>
+          <a class="dl" href="#" data-download="linuxDeb"><b>Linux</b><span>.deb (Ubuntu, Debian)</span></a>
         </div>
+        <p class="fine">Windows also as a <a href="#" data-download="windowsZip">.zip</a>. All files: <a href="https://github.com/SalmanArshad146/dictavue/releases">releases page</a>.</p>
       </section>
 
       <!-- FAQ -->
@@ -199,10 +200,6 @@
             <summary>Mac says "Dictavue is damaged and can't be opened"</summary>
             <p>Move Dictavue to Applications, then run this once in Terminal, and open it again:</p>
             <pre><code>xattr -cr /Applications/Dictavue.app &amp;&amp; codesign --force --deep --sign - /Applications/Dictavue.app</code></pre>
-          </details>
-          <details>
-            <summary>I lost my download link</summary>
-            <p>Email <a data-site-mail href="#"></a> from the address you bought with and we'll send it again.</p>
           </details>
         </div>
       </section>

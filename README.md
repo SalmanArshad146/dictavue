@@ -4,7 +4,7 @@ The public sales site: features, pricing, FAQ, a thank-you page, privacy and ter
 plain HTML, CSS and a little JavaScript, with no build step.
 
 ## Edit
-- **Price, checkout link, support email:** `site.js` (the `DICTAVUE_SITE` object at the top).
+- **Price, checkout link, support email, download links:** `site.js` (the `DICTAVUE_SITE` object at the top).
   - `checkoutUrl` is the payment page from your gateway. While it's empty, the buy buttons read
     "Coming soon: email us".
   - Set the gateway's "after payment" redirect to `https://yourdomain.com/thanks.html`.
@@ -23,6 +23,8 @@ Upload the folder to any static host:
 - **GitHub Pages:** publish the `website` folder.
 
 ## Downloads
-The site never links to the installers, so only buyers get them. Deliver them after payment:
-- set up your payment gateway to email download links after each sale, or
-- send the links yourself, for example from a private Google Drive or Dropbox folder.
+The download buttons point at the GitHub release `v0.1.0` of the public repo `SalmanArshad146/dictavue`.
+For a new version:
+1. Create a release there.
+2. Attach the files from `dist/`.
+3. Update `version` and the file names in `site.js`.
